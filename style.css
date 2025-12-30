@@ -1,0 +1,83 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.one {
+    text-align: center;
+    border: 2px solid #222;
+    padding: 30px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #0072ff, #00c6ff);
+    color: white;
+    width: 350px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.one:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Input styling */
+#in {
+    width: 80%;
+    max-width: 250px;
+    height: 45px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 16px;
+    margin: 20px 0;
+    box-shadow: inset 2px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Button styling */
+button {
+    margin-top: 10px;
+    border-radius: 25px;
+    width: 120px;
+    height: 40px;
+    border: none;
+    background: white;
+    color: #0072ff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background: #0072ff;
+    color: white;
+    transform: scale(1.05);
+}
+
+.result{
+    margin-top: 10px;
+    border-radius: 5px;
+    width: 120px;
+    height: 40px;
+    border: none;
+    background: white;
+    color: #000000;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}

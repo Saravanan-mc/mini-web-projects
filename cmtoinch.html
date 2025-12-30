@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CM to Inch Converter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+
+        h2{
+            text-align: center;
+            padding: 30px;
+        }
+
+        .div{
+            margin-top: 100px;
+            margin-left: 500px;
+            border: 2px solid #000;
+            padding: 20px;
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            border-radius: 30px;
+            justify-content: center;
+            background-color: lightblue;
+        }
+        input, button {
+            padding: 10px;
+            margin: 5px;
+            font-size: 16px;
+            border-radius: 45px;
+        }
+
+        button{
+             background-color: green;
+             width: 200px;
+             margin-left: 45px;
+             text-align: center;
+             align-items: center;
+        }
+
+        #result {
+            margin-top: 20px;
+            width: 200px;
+            height: 5px;
+            font-weight: bold;
+            text-align: center;
+            border: 2px solid #000;
+            padding: 20px;
+            border-radius: 30px;
+            background-color: white;
+            margin-left: 25px;
+        }
+
+    </style>
+</head>
+<body>
+<div class="div">
+    <h2>Centimeter to Inch Converter</h2>
+
+    <input type="number" id="cm" placeholder="Enter cm">
+    <button onclick="convert()">Convert</button>
+
+    <p id="result"></p>
+</div>
+    <script>
+        function convert() {
+            let cm = document.getElementById("cm").value;
+            let inch = cm / 2.54;
+            let ans = document.getElementById("result")
+            ans.innerText = cm + " cm = " + inch.toFixed(2) + " inches";
+        }
+    </script>
+
+</body>
+</html>

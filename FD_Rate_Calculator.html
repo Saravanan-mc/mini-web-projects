@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FD Rate Calculator</title>
+</head>
+<body>
+
+    <h2>Fixed Deposit Calculator</h2>
+
+    <label>Principal Amount (₹):</label><br>
+    <input type="number" id="principal"><br><br>
+
+    <label>Interest Rate (% per year):</label><br>
+    <input type="number" id="rate"><br><br>
+
+    <label>Time Period (Years):</label><br>
+    <input type="number" id="time"><br><br>
+
+    <button onclick="calculateFD()">Calculate</button>
+
+    <p id="result"></p>
+
+    <script>
+        function calculateFD() {
+            let p = document.getElementById("principal").value;
+            let r = document.getElementById("rate").value;
+            let t = document.getElementById("time").value;
+
+            // Simple Interest Formula for FD
+            let interest = (p * r * t) / 100;
+            let maturityAmount = Number(p) + interest;
+
+            document.getElementById("result").innerText =
+                "Maturity Amount: ₹" + maturityAmount.toFixed(2);
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tamil Nadu City Stats</title>
+</head>
+<body>
+
+    <h2>Tamil Nadu City Stats Tool</h2>
+
+    <select id="city">
+        <option value="">Select a City</option>
+        <option value="chennai">Chennai</option>
+        <option value="coimbatore">Coimbatore</option>
+        <option value="madurai">Madurai</option>
+        <option value="trichy">Trichy</option>
+    </select>
+
+    <p id="stats"></p>
+
+    <script>
+        const citySelect = document.getElementById("city");
+        const statsPara = document.getElementById("stats");
+
+        citySelect.addEventListener("change", () => {
+            let city = citySelect.value;
+            let stats = "";
+
+            if (city === "chennai") {
+                stats = "City: Chennai | Population: 7 Million | Famous for: IT & Beaches";
+            } 
+            else if (city === "coimbatore") {
+                stats = "City: Coimbatore | Population: 2 Million | Famous for: Textiles & Industries";
+            } 
+            else if (city === "madurai") {
+                stats = "City: Madurai | Population: 1.5 Million | Famous for: Meenakshi Temple";
+            } 
+            else if (city === "trichy") {
+                stats = "City: Trichy | Population: 1 Million | Famous for: Rockfort Temple";
+            } 
+            else {
+                stats = "";
+            }
+
+            statsPara.innerText = stats;
+        });
+    </script>
+
+</body>
+</html>
